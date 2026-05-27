@@ -19,7 +19,7 @@ public class BeneficiarioController {
         this.repository = repository;
     }
 
-    @GetMapping("/")
+    @GetMapping("/beneficiarios")
     public String listar(Model model) {
 
         model.addAttribute("lista", repository.findAll());
